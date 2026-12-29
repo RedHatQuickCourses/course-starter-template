@@ -1,0 +1,6 @@
+# Reference URLs for QuickCourse content generation.
+# One URL per line. Blank lines and lines starting with '#' are ignored.
+# Each URL is checked for accessibility before its content is used as a source.
+#
+# Example:
+# https://docs.redhat.com/en/documentation/
